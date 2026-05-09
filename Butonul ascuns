@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Semafor</title>
+</head>
+<body>
+<button
+        id="buton"
+        onclick="schimbaCuloarea()"
+        style="background-color: red;"
+>
+  Semafor
+</button>
+<script>
+  let stare = 0;
+  function schimbaCuloarea()
+  {
+    let buton = document.getElementById("buton");
+    if (stare == 0)
+    {
+      buton.style.backgroundColor = "yellow";
+      stare = 1;
+    }
+    else if (stare == 1)
+    {
+      buton.style.backgroundColor = "green";
+      stare = 2;
+    }
+    else
+    {
+      buton.style.backgroundColor = "red";
+      stare = 0;
+    }
+  }
+</script>
+</body>
+</html>
